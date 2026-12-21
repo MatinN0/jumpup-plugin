@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Permission required by Myket in-app billing -->
+    <uses-permission android:name="ir.mservices.market.BILLING" />
+
+    <!-- Needed on Android 11+ (package visibility) so the game can talk to Myket -->
+    <queries>
+        <package android:name="ir.mservices.market" />
+        <intent>
+            <action android:name="ir.mservices.market.InAppBillingService.BIND" />
+            <data android:mimeType="*/*" />
+        </intent>
+    </queries>
+
+    <application>
+        <meta-data
+            android:name="org.godotengine.plugin.v2.MyketBilling"
+            android:value="ir.jumpup.myketbilling.MyketBillingPlugin" />
+    </application>
+
+</manifest>

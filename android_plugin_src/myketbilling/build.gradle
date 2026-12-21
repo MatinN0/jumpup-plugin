@@ -1,0 +1,27 @@
+plugins {
+    id 'com.android.library'
+}
+
+android {
+    namespace 'ir.jumpup.myketbilling'
+    compileSdk 34
+
+    defaultConfig {
+        minSdk 21
+    }
+
+    buildFeatures {
+        aidl true
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    // Compiled against the Godot 4.2 Android library. The plugin only uses APIs that
+    // exist unchanged in every later Godot 4.x version, so it also works with newer editors.
+    compileOnly "org.godotengine:godot:4.2.0.stable"
+}
